@@ -1,1 +1,0 @@
-# comp3220-search-heuristics.-sjz
